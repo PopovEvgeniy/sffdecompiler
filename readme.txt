@@ -4,7 +4,7 @@
 
             Some code taken from Sffextract by Osuna Richert Christophe
 
-                             Version 2.2.2.1
+                             Version 2.2.3
 
 The program description.
 
@@ -14,20 +14,33 @@ This program takes a target file name as the command-line argument.
 Exit codes.
 
 0: The operation was successfully completed.
-1: Can't open the input file.
-2: Can't create the output file.
-3: Can't read data!
-4: Can't write data!
-5: Can't get the current position.
-6: Can't jump to the target offset.
-7: Can't allocate memory.
-8: The invalid format.
-9: Can't get the file size!
-10: The command-line arguments are invalid!
+1: The input file name is empty.
+2: The output file name is empty.
+3: Can't open the input file.
+4: Can't create the output file.
+5: Can't close the output file correctly.
+6: Can't read data!
+7: Can't write data!
+8: Can't get the current position.
+9: Can't jump to the target offset.
+10: Can't allocate memory.
+11: The invalid format.
+12: Can't get the file size!
+13: Can't rewind the file!
+14: The file is too big.
+15: The command-line arguments are invalid!
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms.
+
+The supported operating system list.
+
+This program can be built under one of the following operating systems:
+
+Unix-like system.
+Haiku.
+Microsoft Windows 2000 or higher.
 
 The source code.
 
@@ -81,3 +94,4 @@ Version history.
 2.2-2.2.1: The small changes.
 2.2.2: The file processing has been improved.
 2.2.2.1: The documentation has been updated.
+2.2.3: The file processing has been improved.
