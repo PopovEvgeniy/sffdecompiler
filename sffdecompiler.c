@@ -58,7 +58,7 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("SFF DECOMPILER 2.2.3");
+ puts("SFF DECOMPILER 2.2.4");
  puts("Mugen image extractor by Popov Evgeniy Alekseyevich, 2009-2026 years");
  puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
  puts("Some code taken from Sffextract by Osuna Richert Christophe");
@@ -385,7 +385,7 @@ char *extract_first(FILE *input,const char *name_without_extension)
  free(name);
  go_offset(input,subhead.next_offset-PALETTE_LENGTH);
  palette=get_memory(PALETTE_LENGTH);
- fread(palette,sizeof(char),PALETTE_LENGTH,input);
+ read_data(palette,PALETTE_LENGTH,input);
  return palette;
 }
 
