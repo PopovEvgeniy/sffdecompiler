@@ -4,7 +4,7 @@
 
             Some code taken from Sffextract by Osuna Richert Christophe
 
-                             Version 2.2.4
+                             Version 2.2.5
 
 The program description.
 
@@ -96,3 +96,4 @@ Version history.
 2.2.2.1: The documentation has been updated.
 2.2.3: The file processing has been improved.
 2.2.4: The small changes.
+2.2.5: The path processing has been improved.
